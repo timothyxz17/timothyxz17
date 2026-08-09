@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Kriss 👋
 
-<!--
-**timothyxz17/timothyxz17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatic Engineering student
 
-Here are some ideas to get you started:
+### 💻 Tech Stack & Tools
+- **Languages:** C, HTML, CSS, SQL
+- **Tools & Editors:** VS Code, CodeBlocks, Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Current Focus
+- 🎯 Building core programming logic & algorithms
+- 🌐 Developing responsive web layouts
+- 📂 Working on personal coding projects & portfolio
+
+just keep swimming
